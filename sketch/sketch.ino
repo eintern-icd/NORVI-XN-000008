@@ -6,7 +6,7 @@
 void setup() {
   Serial.begin(115200);
   delay(1000);
-  Serial.println("NORVI-XN-000008 initialized successfully!");
+  Serial.println("NORVI-XN-000008 initialized !");
 }
 
 void loop() {
